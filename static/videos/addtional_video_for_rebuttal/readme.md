@@ -21,3 +21,11 @@ This folder contains five videos showcasing the performance of our method on a r
 - Robotic System: Flexiv Rizon 4 (7-DoF robotic arm) with Flexiv-GN01 gripper.
 
 - Environment: Tasks were performed in realistic settings on tabletop.
+
+
+
+1. OpenPenLid.mp4
+2. PlaceLid.mp4
+3. PressStapler.mp4
+4. RotateScissorsHandle.mp4
+5. TeaSetPlacement.mp4
