@@ -306,7 +306,7 @@
        style="width: 100%; height: auto; border-radius: 8px;">
   <figcaption style="margin-top: 0.5rem; font-size: 0.95rem; color: #555; font-style: italic;">
     <strong>Overview of our framework.</strong> Given an RGB-D image and language instructions, (a) our framework first leverages the VLM to extract task-oriented information. Based on this information, we retrieve top-k Manipulation Concepts from pre-built library and finally select the most suitable one. 
-    (b) We then use Grounded-SAM to obtain the point clouds of the target object and its actionable part, which is fed into parameter estimation module to predict both the geometric and interaction parameters. (c) These acquired parameters are used to instantiate the selected concept, which then analytically derives the executable action to complete the task.
+    (b) We then use SAM3 to obtain the point clouds of the target object and its actionable part, which is fed into parameter estimation module to predict both the geometric and interaction parameters. (c) These acquired parameters are used to instantiate the selected concept, which then analytically derives the executable action to complete the task.
   </figcaption>
 </figure>
 
@@ -329,7 +329,7 @@
             muted 
             preload="metadata"
             > <!-- 可选：添加封面图 -->
-            <source src="static/videos/box.mp4" type="video/mp4">
+            <source src="static/videos/single_trial/OpenBoxCover.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
           <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
@@ -342,7 +342,7 @@
       <div class="column is-one-third-mobile is-half-tablet is-one-quarter-desktop">
         <div class="box p-0">
           <video class="video-responsive" controls muted preload="metadata">
-            <source src="static/videos/laptop.mp4" type="video/mp4">
+            <source src="static/videos/single_trial/OpenLaptopCover.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
           <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
@@ -355,11 +355,11 @@
       <div class="column is-one-third-mobile is-half-tablet is-one-quarter-desktop">
         <div class="box p-0">
           <video class="video-responsive" controls muted preload="metadata">
-            <source src="static/videos/addtional_video_for_rebuttal/CloseDrawer.mp4" type="video/mp4">
+            <source src="static/videos/single_trial/PullCabinetDrawer.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
           <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
-            Task C: Drawer Pushing
+            Task C: Drawer Pulling
           </p>
         </div>
       </div>
@@ -368,27 +368,28 @@
       <div class="column is-one-third-mobile is-half-tablet is-one-quarter-desktop">
         <div class="box p-0">
           <video class="video-responsive" controls muted preload="metadata">
-            <source src="static/videos/addtional_video_for_rebuttal/OpenMicrowave.mp4" type="video/mp4">
+            <source src="static/videos/single_trial/OpenBottleCap.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
           <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
-            Task D: Microwave Door Opening
+            Task D: Bottle Cap Opening
           </p>
         </div>
       </div>
+      
     </div>
 
     <!-- Row 2 -->
     <div class="columns is-multiline is-centered mt-6">
-      <!-- Video 5 -->
+     <!-- Video 5 -->
       <div class="column is-one-third-mobile is-half-tablet is-one-quarter-desktop">
         <div class="box p-0">
           <video class="video-responsive" controls muted preload="metadata">
-            <source src="static/videos/addtional_video_for_rebuttal/PressStapler.mp4" type="video/mp4">
+            <source src="static/videos/single_trial/OpenPotLid.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
           <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
-            Task E: Stapler Lid Pressing
+            Task E: Pot Lid Lifting
           </p>
         </div>
       </div>
@@ -397,7 +398,7 @@
       <div class="column is-one-third-mobile is-half-tablet is-one-quarter-desktop">
         <div class="box p-0">
           <video class="video-responsive" controls muted preload="metadata">
-            <source src="static/videos/addtional_video_for_rebuttal/PlaceLid.mp4" type="video/mp4">
+            <source src="static/videos/single_trial/PlaceKettleLid.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
           <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
@@ -410,27 +411,30 @@
       <div class="column is-one-third-mobile is-half-tablet is-one-quarter-desktop">
         <div class="box p-0">
           <video class="video-responsive" controls muted preload="metadata">
-            <source src="static/videos/addtional_video_for_rebuttal/OpenPenLid.mp4" type="video/mp4">
+            <source src="static/videos/single_trial/LiftKettleHandle.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
           <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
-            Task G: Pen Cap Opening
+            Task G: Kettle Handle Lifting
           </p>
         </div>
       </div>
+      
 
       <!-- Video 8 -->
       <div class="column is-one-third-mobile is-half-tablet is-one-quarter-desktop">
         <div class="box p-0">
           <video class="video-responsive" controls muted preload="metadata">
-            <source src="static/videos/addtional_video_for_rebuttal/RotateScissorsHandle.mp4" type="video/mp4">
+            <source src="static/videos/single_trial/OpenPenCap.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
           <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
-            Task H: Scissors Opening
+            Task H: Pen Cap Opening
           </p>
         </div>
       </div>
+
+    </div>
 
     <!-- Row 3 -->
     <div class="columns is-multiline is-centered mt-6">
@@ -438,11 +442,11 @@
       <div class="column is-one-third-mobile is-half-tablet is-one-quarter-desktop">
         <div class="box p-0">
           <video class="video-responsive" controls muted preload="metadata">
-            <source src="static/videos/addtional_video_for_rebuttal/RotateBottleLid.mp4" type="video/mp4">
+            <source src="static/videos/single_trial/OpenMicrowave.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
           <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
-            Task I: Bottle Lid Twisting
+            Task I: Microwave Door Opening
           </p>
         </div>
       </div>
@@ -451,11 +455,11 @@
       <div class="column is-one-third-mobile is-half-tablet is-one-quarter-desktop">
         <div class="box p-0">
           <video class="video-responsive" controls muted preload="metadata">
-            <source src="static/videos/addtional_video_for_rebuttal/PressButton.mp4" type="video/mp4">
+            <source src="static/videos/single_trial/CloseCabinetDrawer.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
           <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
-            Task J: Button Pressing
+            Task J: Drawer Closing
           </p>
         </div>
       </div>
@@ -464,11 +468,11 @@
       <div class="column is-one-third-mobile is-half-tablet is-one-quarter-desktop">
         <div class="box p-0">
           <video class="video-responsive" controls muted preload="metadata">
-            <source src="static/videos/addtional_video_for_rebuttal/PushBlock.mp4" type="video/mp4">
+            <source src="static/videos/single_trial/PressStapler.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
           <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
-            Task K: Block Pushing
+            Task K: Stapler Lid Pressing
           </p>
         </div>
       </div>
@@ -477,11 +481,69 @@
       <div class="column is-one-third-mobile is-half-tablet is-one-quarter-desktop">
         <div class="box p-0">
           <video class="video-responsive" controls muted preload="metadata">
-            <source src="static/videos/addtional_video_for_rebuttal/HitPingpong.mp4" type="video/mp4">
+            <source src="static/videos/single_trial/RotateScissorsHandle.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
           <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
-            Task L: Ping Pong Hitting
+            Task L: Scissors Opening
+          </p>
+        </div>
+      </div>
+
+
+    </div>
+
+
+    <!-- Row 4 -->
+    <div class="columns is-multiline is-centered mt-6">
+      <!-- Video 13 -->
+      <div class="column is-one-third-mobile is-half-tablet is-one-quarter-desktop">
+        <div class="box p-0">
+          <video class="video-responsive" controls muted preload="metadata">
+            <source src="static/videos/single_trial/TwistBottleCap.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
+            Task M: Bottle Cap Twisting
+          </p>
+        </div>
+      </div>
+
+      <!-- Video 14 -->
+      <div class="column is-one-third-mobile is-half-tablet is-one-quarter-desktop">
+        <div class="box p-0">
+          <video class="video-responsive" controls muted preload="metadata">
+            <source src="static/videos/single_trial/PressButton.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
+            Task N: Button Pressing
+          </p>
+        </div>
+      </div>
+
+      <!-- Video 15 -->
+      <div class="column is-one-third-mobile is-half-tablet is-one-quarter-desktop">
+        <div class="box p-0">
+          <video class="video-responsive" controls muted preload="metadata">
+            <source src="static/videos/single_trial/PushBlock.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
+            Task O: Block Pushing
+          </p>
+        </div>
+      </div>
+
+      <!-- Video 16 -->
+      <div class="column is-one-third-mobile is-half-tablet is-one-quarter-desktop">
+        <div class="box p-0">
+          <video class="video-responsive" controls muted preload="metadata">
+            <source src="static/videos/single_trial/HitPingpong.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
+            Task P: Ping Pong Hitting
           </p>
         </div>
       </div>
@@ -511,7 +573,7 @@
             controls 
             muted 
             preload="metadata">
-            <source src="static/videos/multi_times/bottle.mp4" type="video/mp4">
+            <source src="static/videos/repeated_trials/bottle.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
           <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
@@ -528,7 +590,7 @@
             controls 
             muted 
             preload="metadata">
-            <source src="static/videos/multi_times/cabinet.mp4" type="video/mp4">
+            <source src="static/videos/repeated_trials/cabinet.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
           <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
@@ -545,11 +607,11 @@
             controls 
             muted 
             preload="metadata">
-            <source src="static/videos/multi_times/pot.mp4" type="video/mp4">
+            <source src="static/videos/repeated_trials/pot.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
           <p class="has-text-centered mt-2 is-size-6 has-text-weight-medium">
-            Pot Cover Lifting<br><small class="has-text-grey">5/5 Successes</small>
+            Pot Lid Lifting<br><small class="has-text-grey">5/5 Successes</small>
           </p>
         </div>
       </div>
@@ -584,7 +646,7 @@
             muted 
             preload="metadata">
             <!-- 修改这里：替换为你视频的路径 -->
-            <source src="static/videos/addtional_video_for_rebuttal/TeaSetPlacement.mp4" type="video/mp4">
+            <source src="static/videos/long_horizon/TeaSetPlacement.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
           <!-- 修改这里：替换为视频下方的标题 -->
